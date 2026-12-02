@@ -123,9 +123,6 @@ git branch -M main
 git remote add origin URL_REPOSITORY_ANDA
 git push -u origin main
 ```
-
-Jangan unggah kunci asli, password, atau file `.env` ke repository.
-
 ## 7. Catatan keamanan
 
 Kode ini dibuat untuk **demonstrasi konsep tugas**, bukan untuk melindungi data
